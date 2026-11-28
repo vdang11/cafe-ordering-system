@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: backend
+  datasource:
+    url: jdbc:mysql://localhost:3306/cafe
+    username: ${DB_USERNAME:cafe}
+    password: ${DB_PASSWORD:cafe}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
