@@ -16,7 +16,7 @@ Sections below marked *(planned)* describe the intended design and are not imple
 |----------|------------|
 | Frontend | React 19, Vite, Tailwind CSS v4, Zustand, React Router, Framer Motion, Radix UI / shadcn |
 | Data fetching | TanStack Query, over a small `fetch` client in `api/client.js` |
-| Backend  | Spring Boot 3, Java 21, Spring Modulith *(planned)* |
+| Backend  | Spring Boot 4.1, Java 21, Spring Modulith |
 | Database | MySQL 8 *(planned)* |
 
 ## Project Structure

@@ -176,7 +176,7 @@ The limit is enforced server-side with Bucket4j backed by Redis, so it holds acr
 
 ## Errors
 
-Errors follow RFC 7807, which Spring Boot 3 supports natively through `ProblemDetail`, plus one added `code` field for the frontend to branch on.
+Errors follow RFC 7807, which Spring Boot supports natively through `ProblemDetail`, plus one added `code` field for the frontend to branch on.
 
 ```json
 {
