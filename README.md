@@ -6,7 +6,7 @@ Customers scan a QR code at their table, browse the menu, customize items, and p
 
 ## Project Status
 
-The **frontend** is in active development (React + Vite). The **backend** (Spring Boot) and **database** (MySQL) are planned but not yet implemented. The frontend already loads the menu through the API layer described in [`docs/api-contract.md`](docs/api-contract.md), but serves it from local mock data while `VITE_USE_MOCK_MENU=true`. Checkout does not submit anywhere yet.
+The **frontend** is in active development (React + Vite). The **backend** (Spring Boot 4.1 + MySQL 8.4) is being built: it starts, runs Flyway migrations and checks its module boundaries, but serves no endpoints yet. The frontend already loads the menu through the API layer described in [`docs/api-contract.md`](docs/api-contract.md), but serves it from local mock data while `VITE_USE_MOCK_MENU=true`. Checkout does not submit anywhere yet.
 
 Sections below marked *(planned)* describe the intended design and are not implemented yet.
 
@@ -17,7 +17,7 @@ Sections below marked *(planned)* describe the intended design and are not imple
 | Frontend | React 19, Vite, Tailwind CSS v4, Zustand, React Router, Framer Motion, Radix UI / shadcn |
 | Data fetching | TanStack Query, over a small `fetch` client in `api/client.js` |
 | Backend  | Spring Boot 4.1, Java 21, Spring Modulith |
-| Database | MySQL 8 *(planned)* |
+| Database | MySQL 8.4, Flyway |
 
 ## Project Structure
 
